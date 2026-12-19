@@ -1,0 +1,11 @@
+.gradle/
+build/
+app/build/
+local.properties
+tools/shots/
+*.apk
+*.jks
+*.keystore
+__pycache__/
+.idea/
+*.iml
