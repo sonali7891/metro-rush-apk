@@ -1,15 +1,15 @@
 # Metro Rush — 3D Endless Runner APK
 
 > **Original Subway Surfers-inspired 3D endless runner built from scratch in Kotlin + OpenGL ES 3.0 + Blender 5.2.**  
-> **Only `3.69 MB` • Zero ads • Zero tracking • Universal Android APK (`minSdk 24` / Android 7.0+).**
+> **Only `3.61 MB` • Zero ads • Zero tracking • Universal Android APK (`minSdk 24` / Android 7.0+).**
 
 ## Direct Download (Android Mobile)
 
-**[⬇️ Download MetroRush-v1.0.apk (3.69 MB)](https://github.com/sonali7891/metro-rush-apk/releases/download/v1.0.0/MetroRush-v1.0.apk)**
+**[⬇️ Download MetroRush-v1.0.apk (3.61 MB)](https://github.com/sonali7891/metro-rush-apk/releases/download/v1.0.0/MetroRush-v1.0.apk)**
 
-- **Version:** `1.0.0` (debug-signed universal JVM/DEX APK)
+- **Version:** `1.0.1` (`versionCode 2`, debug-signed universal JVM/DEX APK — verified on **Realme RMX3990 / Android 16** + Pixel 6 Android 35 emulator)
 - **Compatibility:** Android 7.0+ (`minSdk 24`, `targetSdk 36`, OpenGL ES 3.0) — works on ARM64, ARM32 & x86_64 devices
-- **SHA-256:** `C0FB81ED27EC57D658729CEF2730EC33B5349E3CB9B64BBF9FDA989E09EE86F0`
+- **SHA-256:** `F0CB4798DE85AE04E05436FF3DB059AD4A62ACA7B42BA844C26759D2274EF4FC`
 
 ### How to Install on Your Phone
 1. Tap the **Download MetroRush-v1.0.apk** link above on your Android phone.

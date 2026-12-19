@@ -56,7 +56,7 @@ uniform vec3 uAmbientSky;
 uniform vec3 uAmbientGround;
 uniform vec3 uFogColor;
 uniform vec2 uFogRange;
-uniform vec3 uCamPos;
+uniform highp vec3 uCamPos;
 uniform float uRoughness;
 uniform float uMetallic;
 uniform float uEmission;
